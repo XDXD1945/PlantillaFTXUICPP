@@ -1,0 +1,53 @@
+# ============================================
+# Archivos de compilación (build artifacts)
+# ============================================
+build/
+cmake-build-debug/
+cmake-build-release/
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# ============================================
+# Archivos de CMake generados
+# ============================================
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# ============================================
+# Archivos del sistema
+# ============================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ============================================
+# Configuración de editores/IDEs
+# ============================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ============================================
+# Archivos de depuración
+# ============================================
+*.log
+*.dump
+*.pid
+*.seed
+
+# ============================================
+# Archivos de datos temporales (opcional)
+# ============================================
+# Si guardas productos.txt, descomenta esto:
+# productos.txt
+# *.tmp
+# *.bak
